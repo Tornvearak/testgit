@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+   const Arrayjson='[{"name":"John","age":30},{"name":"Jane","age":25}]';
+   const Json = JSON.stringify(Arrayjson)
+   console.log(Arrayjson);
+   const ArrayObj=JSON.parse(Arrayjson);
+   ArrayObj.forEach((value)=>{
+    console.log(value.name);
+     console.log(value.age);
+   })
+
+   
+</script>
+</html>

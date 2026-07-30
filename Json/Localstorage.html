@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+   // localStorage.setItem('name','John');
+    //localStorage.setItem('name1','Jane');
+    //localStorage.removeItem('name')
+   // localStorage.clear();
+    
+   // const Username1 = localStorage.getItem('name1');
+   // console.log(Username);
+   // console.log(Username1);
+   const ArrayObj=[{"name":"John","age":30},{"name":"Jane","age":25},{"name":"ane","age":45}];
+   const Json = JSON.stringify(ArrayObj);
+   localStorage.setItem('AJson',Json);
+   const AJon1 = localStorage.getItem('AJson');
+   console.log(AJon1)
+   const Obj1 = JSON.parse(AJon1);
+   console.log(Obj1);
+   Obj1.map((value)=>{
+    console.log(value.name);
+    console.log(value.age);
+   })
+</script>
+</html>
